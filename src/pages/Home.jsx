@@ -1,6 +1,6 @@
 import React from "react";
 import NavbarComp from "../components/NavbarComp";
-import "./home.css";
+import "./Home.css";
 import Trending from "../components/Trending";
 import blogs from "../utils/MockData";
 
