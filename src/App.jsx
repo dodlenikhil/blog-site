@@ -2,8 +2,7 @@ import { Routes, Route } from "react-router-dom";
 import Register from "./pages/Register";
 import Login from "./pages/Login";
 import Home from "./pages/Home";
-
-import Category from "./pages/category";
+import Category from"./pages/Category-blog";
 
 
 function App() {

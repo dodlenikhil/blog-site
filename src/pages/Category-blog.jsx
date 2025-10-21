@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 import NavbarComp from "../components/NavbarComp";
 import blogs from "../utils/MockData";
-import "./category.css";
+import "./Categorys.css"
 import Tranding from "../components/Trending";
 const Category = () => {
   const [selectedCategory, setSelectedCategory] = useState("All");
